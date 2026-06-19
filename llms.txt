@@ -1,0 +1,14 @@
+# llms.txt — Onyx Hive Protocols
+
+The Onyx Hive Protocols contain the strategic execution framework for the Onyx Hive Multi-Agent System (MAS), authored by **Mohamed Omar (The Growth Architect)**.
+
+## Core Methodology
+- **Objective:** Strategic execution and multi-agent coordination for revenue engineering.
+- **Focus:** Agent orchestration, MAS deployment protocols.
+
+## Key Assets
+- [README.md](README.md) — Framework overview and protocol summaries.
+
+## Integration
+- This project is a critical execution node within the [Growth Architect Knowledge Graph](https://github.com/mohamedOmar11111/the-growth-architect).
+- These protocols define how the [TAMO Intelligence Squad](https://github.com/mohamedOmar11111/tamo-intelligence-squad) operates and scales growth missions.
