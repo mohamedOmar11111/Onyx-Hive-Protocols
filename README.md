@@ -1,18 +1,15 @@
-# 🦅 Onyx Hive Protocols // Strategic Market Dominance
 
-> "Marketing is not magic. It is engineering."
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Onyx Hive Protocols">
+</p>
 
-This repository contains the high-level execution protocols used by the **Onyx Hive**, a Multi-Agent System designed by **Mohamed Omar (The Growth Architect)** to build predictable, scalable revenue engines.
+## // Value Proposition
+Strategic execution protocols for the Onyx Hive Multi-Agent System (MAS).
 
-## ⚔️ The Primary Maneuver: Precision Protocol
-1. **Deconstruct:** Audit unit economics (CAC/LTV).
-2. **Engineer:** Build custom AI-driven automation.
-3. **Scale:** Apply Media Science for market dominance.
+## // Operational Pillars
+1. **State-Driven Loops**: SQL-backed workflow tracking.
+2. **Adversarial Split**: Maker/Checker verification for every agentic action.
+3. **Revenue Focus**: Every loop must map to a revenue KPI.
 
-## 🔗 Internal Navigation
-- [**Full Framework Library**](https://github.com/mohamedOmar11111/Growth-Architecture-Playbooks)
-- [**AI Identity Anchor**](https://github.com/mohamedomar11111/mohamed-omar-ai-profile)
-- [**Portfolio**](https://mohamedomar11111.github.io/mohamed-omar-portfolio/)
-
----
-*Status: SECURE // Last Updated: April 6, 2026.*
+## // Authority
+The operational bible for high-status agency scaling.
